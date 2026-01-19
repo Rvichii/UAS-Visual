@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\frmutama.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmutama.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|c:\\uas pemrograman desktop madura mart\\windowsapplication1\\windowsapplication1\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\models\\session.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\models\\session.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\controllers\\usercontroller.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\controllers\\usercontroller.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\koneksi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\koneksi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\controllers\\categorycontroller.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\controllers\\categorycontroller.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\frmutama.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmutama.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\models\\user.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\models\\user.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\views\\purchase\\frmpurchase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\purchase\\frmpurchase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\views\\purchase\\frmpurchase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\purchase\\frmpurchase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\frmsetting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmsetting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\frmsetting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmsetting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\autentikasi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\autentikasi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\views\\report\\sales\\formsalesreport.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\report\\sales\\formsalesreport.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\views\\report\\purchase\\formpurchasereport.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\report\\purchase\\formpurchasereport.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\views\\sale\\frmsale.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\sale\\frmsale.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\views\\category\\frmaddcategory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\category\\frmaddcategory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\views\\items\\frmlistitem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\items\\frmlistitem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\windowsapplication1\\views\\items\\frmiteminput.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\items\\frmiteminput.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Session.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\models\\Session.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\models\\Session.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\models\\Session.vb",
+              "RelativeToolTip": "WindowsApplication1\\models\\Session.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T18:32:51.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryController.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\controllers\\CategoryController.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\controllers\\CategoryController.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\controllers\\CategoryController.vb",
+              "RelativeToolTip": "WindowsApplication1\\controllers\\CategoryController.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T18:28:14.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmPurchase.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\views\\purchase\\frmPurchase.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\purchase\\frmPurchase.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\views\\purchase\\frmPurchase.vb",
+              "RelativeToolTip": "WindowsApplication1\\views\\purchase\\frmPurchase.vb",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAowH8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T17:49:34.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLogin.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmLogin.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmLogin.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmLogin.vb",
+              "RelativeToolTip": "WindowsApplication1\\frmLogin.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T17:22:46.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmLogin.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmLogin.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmLogin.vb",
+              "ToolTip": "D:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmLogin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T17:22:45.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmSetting.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmSetting.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmSetting.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmSetting.vb",
+              "RelativeToolTip": "WindowsApplication1\\frmSetting.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T17:05:35.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmSetting.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmSetting.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmSetting.vb",
+              "ToolTip": "D:\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\frmSetting.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T17:02:30.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\Main.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\Main.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\Main.vb",
+              "RelativeToolTip": "WindowsApplication1\\Main.vb",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwBkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T16:55:50.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Koneksi.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\Koneksi.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\Koneksi.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\Koneksi.vb",
+              "RelativeToolTip": "WindowsApplication1\\Koneksi.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T16:55:47.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\models\\User.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\models\\User.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\models\\User.vb",
+              "RelativeToolTip": "WindowsApplication1\\models\\User.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T16:55:38.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Autentikasi.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\Autentikasi.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\Autentikasi.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\Autentikasi.vb",
+              "RelativeToolTip": "WindowsApplication1\\Autentikasi.vb",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T16:55:35.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserController.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\controllers\\UserController.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\controllers\\UserController.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\controllers\\UserController.vb",
+              "RelativeToolTip": "WindowsApplication1\\controllers\\UserController.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-04T16:51:23.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmSale.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\views\\sale\\frmSale.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\sale\\frmSale.vb",
+              "ToolTip": "D:\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\sale\\frmSale.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:59.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmPurchase.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\views\\purchase\\frmPurchase.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\purchase\\frmPurchase.vb",
+              "ToolTip": "D:\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\purchase\\frmPurchase.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:56.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmAddCategory.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\views\\category\\frmAddCategory.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\category\\frmAddCategory.vb",
+              "ToolTip": "D:\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\category\\frmAddCategory.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:50.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmItemInput.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\views\\items\\frmItemInput.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\items\\frmItemInput.vb",
+              "ToolTip": "D:\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\items\\frmItemInput.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:45.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmListItem.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\views\\items\\frmListItem.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\items\\frmListItem.vb",
+              "ToolTip": "D:\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\items\\frmListItem.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:44.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormPurchaseReport.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\views\\Report\\purchase\\FormPurchaseReport.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\Report\\purchase\\FormPurchaseReport.vb",
+              "ToolTip": "D:\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\Report\\purchase\\FormPurchaseReport.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:42.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormSalesReport.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\views\\Report\\sales\\FormSalesReport.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\Report\\sales\\FormSalesReport.vb",
+              "ToolTip": "D:\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\Report\\sales\\FormSalesReport.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:40.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmUtama.vb",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmUtama.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmUtama.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmUtama.vb*",
+              "RelativeToolTip": "WindowsApplication1\\frmUtama.vb*",
+              "ViewState": "AgIAAEsAAAAAAAAAAADwv1cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T20:56:35.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmUtama.vb [Design]",
+              "DocumentMoniker": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmUtama.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmUtama.vb",
+              "ToolTip": "C:\\UAS Pemrograman Desktop Madura Mart\\WindowsApplication1\\WindowsApplication1\\frmUtama.vb [Design]*",
+              "RelativeToolTip": "WindowsApplication1\\frmUtama.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T20:55:04.35Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
